@@ -1,0 +1,47 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+}
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+.flex {
+  display: flex;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  
+  flex-wrap: wrap;
+}
+.card {
+  width: 300px;
+  height: 390px;
+  border: 2px solid black;
+  padding: 15px;
+  border-radius: 10px; 
+  img {
+  width: 250px;
+}
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  background: dodgerblue;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  display: block;
+  margin: 5px auto;
+}
